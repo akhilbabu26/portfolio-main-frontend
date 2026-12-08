@@ -6,6 +6,34 @@ import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 const PROJECTS = [
   {
     id: 1,
+    title: 'TradeDrift',
+    subtitle: 'Kafka-Based Cryptocurrency Exchange Simulator',
+    description:
+      'Microservices exchange simulator in Go (Order, Matching Engine, Settlement, Wallet, Portfolio, Notification) over Kafka & gRPC, featuring a FIFO matching engine, Razorpay wallet top-ups, Saga/Outbox settlement, WebSockets, and Prometheus/Grafana monitoring.',
+    stack: ['Go', 'Kafka', 'gRPC', 'PostgreSQL', 'Redis', 'WebSockets', 'Prometheus', 'Grafana'],
+    github: 'https://github.com/akhilbabu26/tradedrift',
+    demo: 'https://tradedrift-frontend.vercel.app/',
+    status: 'Live · In Progress',
+    accent: '#10b981',
+    images: ['/tradedrift_1.jpg', '/tradedrift_2.jpg', '/tradedrift_3.jpg'],
+    num: '01',
+  },
+  {
+    id: 2,
+    title: 'Epic Gateway',
+    subtitle: 'Configurable API Gateway in Go & Fiber',
+    description:
+      'Team-built API Gateway with dynamic routing, reverse proxying, configurable rate limiting, load balancing, JWT/API-key auth, circuit breaking, and RiskGuard device-risk evaluation.',
+    stack: ['Go', 'Fiber', 'PostgreSQL', 'PGX', 'Redis', 'JWT', 'RiskGuard'],
+    github: 'https://github.com/akhilbabu26/API_Gateway_Auth_Platform-',
+    demo: '',
+    status: 'In Progress (Team of 4)',
+    accent: '#f59e0b',
+    images: ['/epic_gateway_1.jpg', '/epic_gateway_2.jpg', '/epic_gateway_3.jpg'],
+    num: '02',
+  },
+  {
+    id: 3,
     title: 'Multibrand',
     subtitle: 'Full-Stack Backend System',
     description:
@@ -16,10 +44,10 @@ const PROJECTS = [
     status: 'Completed',
     accent: '#3b82f6',
     images: ['/multibrand_1.png', '/multibrand_2.png'],
-    num: '01',
+    num: '03',
   },
   {
-    id: 2,
+    id: 4,
     title: 'GO-CALCULATOR',
     subtitle: 'A simple calculator using REACT JS and JAVASCRIPT ',
     description:
@@ -30,22 +58,8 @@ const PROJECTS = [
     status: 'Completed',
     accent: '#7c3aed',
     images: ['/go-cal2.png','go-calc-1.png'],  // add more: ['/img1.png', '/img2.png']
-    num: '02',
+    num: '04',
   },
-  // {
-  //   id: 3,
-  //   title: 'Portfolio Website',
-  //   subtitle: 'Full-Stack Developer Portfolio',
-  //   description:
-  //     'This very site — a modern full-stack portfolio with an interactive physics-based skills section, LeetCode stats dashboard, and Go backend for the contact form.',
-  //   stack: ['React', 'Framer Motion', 'Go', 'Gin', 'Tailwind CSS'],
-  //   github: 'https://github.com/akhilbabu26/portfolio-main-frontend',
-  //   demo: 'https://portfolio-main-frontend.vercel.app/',
-  //   status: 'Completed',
-  //   accent: '#10b981',
-  //   images: ['/project_portfolio.png'],  // add more: ['/img1.png', '/img2.png']
-  //   num: '03',
-  // },
 ];
 
 const N = PROJECTS.length;

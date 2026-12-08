@@ -22,7 +22,7 @@ const Contact = () => {
           from_name:  form.name,
           from_email: form.email,
           message:    form.message,
-          to_email:   'akhilbabu.golang@gmail.com',
+          to_email:   'akhilbabu.go@gmail.com',
         },
         import.meta.env.VITE_EMAILJS_PUBLIC_KEY
       );
@@ -79,13 +79,13 @@ const Contact = () => {
               <ContactInfoItem
                 icon={<MdEmail size={20} />}
                 label="Email"
-                value="akhilbabu.golang@gmail.com"
-                href="mailto:akhilbabu.golang@gmail.com"
+                value="akhilbabu.go@gmail.com"
+                href="mailto:akhilbabu.go@gmail.com"
               />
               <ContactInfoItem
                 icon={<FaWhatsapp size={18} />}
                 label="WhatsApp"
-                value="+91 8590223885"
+                value="+91 8138879885"
                 href="https://wa.me/918590223885?text=Hello%20I%20found%20your%20portfolio"
                 color="#25D366"
               />

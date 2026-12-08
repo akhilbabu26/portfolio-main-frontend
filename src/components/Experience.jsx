@@ -4,17 +4,28 @@ import { MdWork, MdSchool } from 'react-icons/md';
 const experiences = [
   {
     type: 'work',
-    role: 'Full-Stack Developer Intern',
-    company: 'Brigion solutions',
-    period: '2025 – Present',
-    location: 'Calicut',
-    description: 'Designing and building scalable REST APIs and microservices using Go and Gin framework.',
+    role: 'Go Backend Developer',
+    company: 'Basalious',
+    period: 'July 2026 – Present',
+    location: 'Remote',
+    description: 'Building the backend of a delivery application in Go within a microservice architecture.',
     points: [
-      'Designed and built scalable RESTful APIs using Golang (Gin), implementing JWT authentication, role-based access control, and middleware pipelines for secure endpoints',
-      'Architected and managed PostgreSQL schemas using GORM',
-      'Developed responsive frontend components using React, Redux, and Tailwind CSS, ensuring seamless integration with backend services',
-      'Containerized applications using Docker and followed a service-repository architecture, improving code maintainability and deployment consistency',
-      'Integrated Redis for caching layers, reducing DB load by 60%',
+      'Building the backend of a delivery application in Go within a microservice architecture, with clear separation of responsibilities between services',
+      'Developing REST APIs for order management and delivery workflows, working alongside an existing team on business logic and service integration',
+      'Collaborating with the backend team on service architecture, implementation decisions, and integration workflows',
+    ],
+  },
+  {
+    type: 'work',
+    role: 'Go Backend Developer Intern',
+    company: 'Bridgeon Solutions',
+    period: 'July 2025 – June 2026',
+    location: 'Calicut, Kerala',
+    description: 'Built REST and gRPC APIs, PostgreSQL schemas, Redis caching, and CI/CD pipelines in Go.',
+    points: [
+      'Built REST and gRPC APIs in Go (Gin) with JWT authentication, RBAC and middleware for logging and rate limiting',
+      'Designed PostgreSQL schemas with GORM; added Redis caching for OTP handling and frequently read data to reduce database load',
+      'Containerised services with Docker and maintained GitHub Actions CI/CD pipelines for automated deployments',
     ],
   },
   // {

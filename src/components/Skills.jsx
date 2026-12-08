@@ -1,28 +1,31 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { SiGo, SiPostgresql, SiDocker, SiPostman, SiRedis, SiGit, SiReact, SiTailwindcss, SiJavascript, SiGithub, SiVercel, SiRailway, SiRedux } from 'react-icons/si';
-import { MdApi, MdPeople, MdLightbulb, MdDevices, MdBuild } from 'react-icons/md';
+import { SiGo, SiPostgresql, SiDocker, SiPostman, SiRedis, SiGit, SiReact, SiTailwindcss, SiJavascript, SiTypescript, SiGithub, SiGithubactions, SiVercel, SiRailway, SiRedux, SiApachekafka, SiPrometheus, SiGrafana } from 'react-icons/si';
+import { MdApi, MdPeople, MdLightbulb, MdDevices, MdBuild, MdLayers, MdCloud } from 'react-icons/md';
 
 const categories = [
   {
     label: 'Backend', accent: '#3b82f6', glow: 'rgba(59,130,246,0.08)', tag: '⚙️', skills: [
       { name: 'Go', icon: SiGo, color: '#00ADD8' }, { name: 'Gin', icon: MdApi, color: '#60a5fa' },
-      { name: 'PostgreSQL', icon: SiPostgresql, color: '#336791' }, { name: 'Redis', icon: SiRedis, color: '#DC382D' },
-      { name: 'REST APIs', icon: MdApi, color: '#818cf8' },
+      { name: 'Fiber', icon: MdApi, color: '#00ACD7' }, { name: 'gRPC', icon: MdApi, color: '#244c5a' },
+      { name: 'Kafka', icon: SiApachekafka, color: '#e2e8f0' }, { name: 'PostgreSQL', icon: SiPostgresql, color: '#336791' },
+      { name: 'Redis', icon: SiRedis, color: '#DC382D' }, { name: 'REST APIs', icon: MdApi, color: '#818cf8' },
     ]
   },
   {
     label: 'Frontend', accent: '#61DAFB', glow: 'rgba(97,218,251,0.06)', tag: '🎨', skills: [
-      { name: 'React', icon: SiReact, color: '#61DAFB' }, { name: 'JavaScript', icon: SiJavascript, color: '#F7DF1E' },
-      { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#38BDF8' }, { name: 'Redux', icon: SiRedux, color: '#9945ff' },
+      { name: 'React', icon: SiReact, color: '#61DAFB' }, { name: 'TypeScript', icon: SiTypescript, color: '#3178C6' },
+      { name: 'JavaScript', icon: SiJavascript, color: '#F7DF1E' }, { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#38BDF8' },
+      { name: 'Redux', icon: SiRedux, color: '#9945ff' }, { name: 'Zustand', icon: MdLayers, color: '#fbbf24' },
     ]
   },
   {
     label: 'Tools & Deployment', accent: '#10b981', glow: 'rgba(16,185,129,0.06)', tag: '🚀', skills: [
-      { name: 'Docker', icon: SiDocker, color: '#2496ED' }, { name: 'Git', icon: SiGit, color: '#F05032' },
+      { name: 'Docker', icon: SiDocker, color: '#2496ED' }, { name: 'GitHub Actions', icon: SiGithubactions, color: '#2088FF' },
+      { name: 'AWS EC2', icon: MdCloud, color: '#FF9900' }, { name: 'Prometheus', icon: SiPrometheus, color: '#E6522C' },
+      { name: 'Grafana', icon: SiGrafana, color: '#F46800' }, { name: 'Git', icon: SiGit, color: '#F05032' },
       { name: 'GitHub', icon: SiGithub, color: '#e2e8f0' }, { name: 'Vercel', icon: SiVercel, color: '#e2e8f0' },
-      { name: 'Railway', icon: SiRailway, color: '#7c3aed' },
-      { name: 'Postman', icon: SiPostman, color: '#FF6C37' },
+      { name: 'Railway', icon: SiRailway, color: '#7c3aed' }, { name: 'Postman', icon: SiPostman, color: '#FF6C37' },
     ]
   },
   {
